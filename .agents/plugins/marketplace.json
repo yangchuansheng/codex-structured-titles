@@ -1,0 +1,20 @@
+{
+  "name": "yangchuansheng",
+  "interface": {
+    "displayName": "Carson Yang"
+  },
+  "plugins": [
+    {
+      "name": "codex-structured-titles",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-structured-titles"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

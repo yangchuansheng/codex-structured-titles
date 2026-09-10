@@ -1,0 +1,22 @@
+{
+  "name": "codex-structured-titles",
+  "version": "0.1.0+codex.20260909174533",
+  "description": "Name Codex Desktop tasks with a date, type, and topic in the language of the user's request.",
+  "author": {
+    "name": "yangchuansheng",
+    "url": "https://github.com/yangchuansheng"
+  },
+  "repository": "https://github.com/yangchuansheng/codex-structured-titles",
+  "interface": {
+    "displayName": "codex-structured-titles",
+    "shortDescription": "Automatic task titles in your request's language.",
+    "longDescription": "Names new Codex Desktop tasks as MMDD\uff5cType\uff5cTopic after the first substantive request. The type and topic follow the request's language. Dates use the task's creation time in the system time zone captured at startup, honoring TZ environment overrides. Requires Node.js and trusted lifecycle hooks.",
+    "developerName": "Carson Yang",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": []
+  }
+}
